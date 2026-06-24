@@ -1,0 +1,35 @@
+{
+  "name": "docsify-export",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsup",
+    "cli": "npx tsx src/cli/cli.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lolrobbe2/docsify-export.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/lolrobbe2/docsify-export/issues"
+  },
+  "homepage": "https://github.com/lolrobbe2/docsify-export#readme",
+  "description": "",
+  "devDependencies": {
+    "tslib": "^2.8.1",
+    "tsup": "^8.5.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.6.0",
+    "picocolors": "^1.1.1"
+  },
+  "bin": {
+    "docsify-export": "./dist/cli.js"
+  }
+}
